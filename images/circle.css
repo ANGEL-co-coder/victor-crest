@@ -1,0 +1,94 @@
+#{
+    margin: 0%;
+    padding: 0%;
+}
+body{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-image: url(./bg-pattern-top.svg);
+    background-color:hsl(185, 75%, 39%) ;
+    min-height: 100vh;
+}
+main{
+    display: flex;
+    flex-direction: row; 
+    align-items: center;
+    flex-direction: column;
+    justify-content: center;
+    width: 24%;
+    border-radius: 20px;
+    overflow: hidden;
+    justify-content: flex-start;
+    background-color:hsl(225, 10%, 92%);
+    background-image: url(bg-pattern-card.svg);
+    background-repeat: no-repeat;
+    min-height:100px;
+}
+img{
+    border-radius 50px;
+    left:120px;
+}
+.cont{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    flex-direction: row;
+    padding-left: 25px;
+}
+h3{
+    color:  hsl(229, 23%, 23%);
+    margin-left: 10px;
+}
+small{
+    
+}
+.victor{
+    left: 28px;
+}
+.london{
+    right: 50px;
+}
+.crest{ 
+   color:(227, 10%, 46%);
+}
+.line{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    width: 100%;
+    height: auto;
+    border-top: 1px solid hsl(227, 10%, 46%);
+}
+.as{
+    color:hsl(227, 10%, 46%);
+    margin-left: 60px;
+}
+.don{
+    margin-right: 10px;
+}
+.be{
+    margin-right: 6px;
+}
+.vo{
+    margin-right: 1px;
+}
+.po{
+    margin-left: 3px;
+}
+.likes{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    width: 100%;
+    height: auto;
+}
+span{
+    color: hsl(227, 10%, 46%);
+    margin-left: 4px;
+}
+img{
+    margin-top: 90px;
+    border-radius: 50%;
+}
